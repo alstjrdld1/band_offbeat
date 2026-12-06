@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="밴드 OFFBEAT(오프비트)의 공연 소식과 지난 공연, 섭외 및 공연 문의를 만나보세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OFFBEAT — 밴드 오프비트">
+  <meta property="og:description" content="정해진 박자 밖에서, 우리만의 음악으로. OFFBEAT 공연 소식 및 섭외 문의.">
+  <meta property="og:image" content="assets/band.webp">
+  <title>OFFBEAT — 밴드 오프비트</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="shows.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="OFFBEAT 홈">OFF<span>BEAT</span><i>.</i></a>
+      <nav aria-label="주 메뉴">
+        <a href="#about">ABOUT</a>
+        <a href="#shows">LIVE</a>
+        <a class="nav-contact" href="#contact">CONTACT <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> BAND OFFBEAT <span class="muted">/</span> EST. ON STAGE</p>
+        <h1 id="hero-title" class="hero-title">OFF<span>BEAT</span><i>.</i></h1>
+        <p class="hero-tagline">정해진 박자 밖에서,<br>우리만의 음악으로.</p>
+        <p class="hero-description">무대와 일상 사이, 음악으로 사람을 만나는 밴드.<br class="desktop-br"> 우리는 오프비트입니다.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#shows">공연 소식 보기 <span aria-hidden="true">↓</span></a>
+          <a class="button outline" href="#contact">공연 섭외 문의 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-index"><span>01 / INTRO</span><span>PLAY IT OFF THE BEAT.</span></div>
+      </div>
+      <figure class="hero-photo">
+        <div class="photo-frame"><img src="assets/band.webp" alt="합주실에서 함께 포즈를 취한 OFFBEAT 밴드 멤버 9명" width="1536" height="2048" fetchpriority="high"></div>
+        <span class="photo-label" aria-hidden="true">THE BAND <span>★</span></span>
+        <figcaption><span>OFFBEAT / GROUP PORTRAIT</span><span>FIG. 01</span></figcaption>
+      </figure>
+    </section>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-inner"><span>GOOD MUSIC</span><b>✳</b><span>GOOD PEOPLE</span><b>✳</b><span>OFF THE BEAT</span><b>✳</b><span>GOOD MUSIC</span><b>✳</b><span>GOOD PEOPLE</span><b>✳</b><span>OFF THE BEAT</span><b>✳</b></div>
+    </div>
+    <section id="about" class="about section-light">
+      <div class="wrap about-inner">
+        <div>
+          <p class="section-kicker"><span>01</span> / ABOUT THE BAND</p>
+          <h2>우리만의<br>리듬으로<span class="accent">.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p class="about-lead">안녕하세요, 밴드 <strong>OFFBEAT</strong>입니다.</p>
+          <p>정기공연부터 버스킹, 지역 축제와 봉사공연까지. 다양한 무대에서 음악을 통해 함께하는 순간을 만들어갑니다.</p>
+          <p>조금은 엇박이어도 괜찮아요. 같은 음악을 좋아하는 사람들과, 오래 기억될 무대를 만들어가고 싶습니다.</p>
+          <div class="tags"><span>LIVE BAND</span><span>FESTIVAL</span><span>BUSKING</span><span>COMMUNITY</span></div>
+        </div>
+      </div>
+    </section>
+    <section id="shows" class="shows section-light" aria-labelledby="shows-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="section-kicker"><span>02</span> / LIVE &amp; ARCHIVE</p><h2 id="shows-title">ON STAGE<span class="accent">.</span></h2><p>우리의 다음 무대, 그리고 함께했던 순간들.</p></div>
+          <div class="record-count" aria-live="polite"><strong id="show-count">--</strong><span>LIVE<br>RECORDS</span></div>
+        </div>
+        <div id="next-show" class="next-show" hidden></div>
+        <div class="archive-header"><h3>공연 기록 <span> / SHOW HISTORY</span></h3><div id="filters" class="filters" aria-label="공연 목록 필터"></div></div>
+        <div id="show-list" class="show-list" aria-live="polite"></div>
+        <noscript><p>공연 목록을 확인하려면 JavaScript를 활성화해 주세요.</p></noscript>
+      </div>
+    </section>
+    <section id="contact" class="contact">
+      <div class="wrap contact-inner">
+        <div><p class="section-kicker"><span>03</span> / GET IN TOUCH</p><h2>LET'S<br>PLAY<span>.</span></h2><p>축제, 행사, 버스킹, 봉사공연 등<br>OFFBEAT와 함께할 무대를 기다립니다.</p></div>
+        <div class="contact-card">
+          <span class="contact-card-label">BOOKING &amp; INQUIRIES</span>
+          <p class="contact-name">공연 섭외 및 기타 문의</p>
+          <a class="phone" id="phone-link" href="tel:01049538759">010-4953-8759</a>
+          <p class="contact-detail">OFFBEAT 담당자</p>
+          <div class="contact-actions"><a class="button contact-call" id="call-link" href="tel:01049538759">전화하기 <span aria-hidden="true">↗</span></a><button class="button contact-copy" id="copy-phone" type="button">번호 복사 <span aria-hidden="true">▣</span></button></div>
+          <p class="copy-status" id="copy-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="#top">OFF<span>BEAT</span><i>.</i></a><p>© <span id="copyright-year">2026</span> OFFBEAT. ALL RIGHTS RESERVED.</p><a class="back-top" href="#top">BACK TO TOP ↑</a></div></footer>
+</body>
+</html>
